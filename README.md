@@ -1,8 +1,8 @@
-[![make.fun · pitch-a-game-oneline-20261202](https://make.fun/badge/pitch-a-game-oneline-20261202.svg)](https://make.fun/bounty/pitch-a-game-oneline-20261202?utm_source=github&utm_medium=readme&utm_campaign=pitch-a-game-oneline-20261202)
+[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-[![rank](https://make.fun/badge/pitch-a-game-oneline-20261202/oy-builds/pitch-a-game-oneline-20261202/rank.svg)](https://make.fun/bounty/pitch-a-game-oneline-20261202)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/oy-builds/pitch-a-game-oneline-20261202/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-[![reward](https://make.fun/badge/pitch-a-game-oneline-20261202/oy-builds/pitch-a-game-oneline-20261202/reward.svg)](https://make.fun/bounty/pitch-a-game-oneline-20261202)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/oy-builds/pitch-a-game-oneline-20261202/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
 # pitch-a-game-oneline-20261202 — PAUSEBREAK
 
